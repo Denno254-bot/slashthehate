@@ -619,3 +619,48 @@ if (campaignSlider) {
     });
 
 }
+
+
+/* =========================================
+   WHY IT MATTERS — SCROLL REVEAL
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const whySection = document.querySelector(".why-section");
+
+    if (!whySection) return;
+
+    const impactCards = whySection.querySelectorAll(".impact-card");
+
+    if (!impactCards.length) return;
+
+    // Activate the reveal animation
+    whySection.classList.add("reveal-ready");
+
+    const revealObserver = new IntersectionObserver(function (entries) {
+
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+
+                impactCards.forEach(function (card, index) {
+
+                    setTimeout(function () {
+                        card.classList.add("is-visible");
+                    }, index * 180);
+
+                });
+
+                revealObserver.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    revealObserver.observe(whySection);
+
+});

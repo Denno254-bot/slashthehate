@@ -655,3 +655,341 @@ img {
         scroll-behavior: auto !important;
     }
 }
+
+
+/* ========================================
+   PREMIUM FOUNDER PROFILE
+======================================== */
+
+.founder-card {
+    position: relative;
+    border: 1px solid rgba(196, 14, 14, 0.12);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 20px 55px rgba(23, 45, 53, 0.12);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.founder-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 65px rgba(23, 45, 53, 0.18);
+}
+
+.founder-card .partner-image {
+    height: 340px;
+    background: var(--cream-dark);
+}
+
+.founder-card .partner-image img {
+    object-position: center 25%;
+}
+
+.founder-card .partner-info {
+    padding: 28px;
+    border-top: 3px solid var(--orange);
+}
+
+.founder-card .card-category {
+    padding: 6px 12px;
+    border-radius: 30px;
+    background: rgba(196, 14, 14, 0.07);
+    color: var(--orange-dark);
+    font-size: 10px;
+    letter-spacing: 1.6px;
+}
+
+.founder-card .partner-info h3 {
+    margin: 8px 0;
+    font-size: 22px;
+    line-height: 1.35;
+}
+
+.founder-card .partner-title {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   PROFESSIONAL INSTITUTIONAL PROFILES
+======================================== */
+
+.partners-grid {
+    width: min(1120px, 92%);
+    gap: 28px;
+}
+
+.partners-grid .partner-card:not(.founder-card) {
+    border: 1px solid rgba(23, 45, 53, 0.09);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(23, 45, 53, 0.07);
+}
+
+.partners-grid .partner-card:not(.founder-card):hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 38px rgba(23, 45, 53, 0.13);
+}
+
+.partners-grid .partner-image {
+    height: 290px;
+    overflow: hidden;
+    background: #eee6d8;
+}
+
+.partners-grid .partner-image img {
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.partners-grid .partner-info {
+    min-height: 175px;
+    padding: 24px 22px;
+    border-top: 1px solid #eee9e1;
+}
+
+.partners-grid .card-category {
+    padding: 5px 10px;
+    border-radius: 30px;
+    background: rgba(23, 45, 53, 0.06);
+    color: var(--navy);
+    font-size: 9px;
+    letter-spacing: 1.2px;
+}
+
+.partners-grid .partner-info h3 {
+    margin: 12px 0 8px;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.partners-grid .partner-title {
+    margin: 0;
+    color: var(--orange-dark);
+    font-size: 13px;
+    line-height: 1.6;
+    font-weight: 700;
+}
+
+/* Consistent card heights */
+
+.partners-grid .partner-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.partners-grid .partner-info {
+    flex: 1;
+}
+
+
+
+/* ========================================
+   PROFESSIONAL PARTNERSHIP OPPORTUNITIES
+======================================== */
+
+.partnership-cta {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 6%;
+    background:
+        radial-gradient(circle at 10% 10%,
+        rgba(196, 14, 14, 0.16), transparent 35%),
+        linear-gradient(135deg, #10232a, #172d35);
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.partnership-cta h2 span {
+    display: block;
+    color: #f0a17c;
+}
+
+.partnership-opportunities {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 45px 0;
+    text-align: left;
+}
+
+.opportunity {
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px;
+    background: rgba(255,255,255,0.06);
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+.opportunity:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.11);
+}
+
+.opportunity > span {
+    color: #f0a17c;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.opportunity h3 {
+    margin: 15px 0 10px;
+    color: white;
+    font-size: 17px;
+}
+
+.opportunity p {
+    margin: 0;
+    color: #c0cecf;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.partnership-cta .cta-button {
+    min-height: 54px;
+    padding: 16px 28px;
+    border-radius: 7px;
+    background: var(--orange);
+    letter-spacing: 0.5px;
+}
+
+.cta-note {
+    margin-top: 20px !important;
+    font-size: 12px !important;
+    color: #aebfc0 !important;
+}
+
+@media (max-width: 750px) {
+    .partnership-opportunities {
+        grid-template-columns: 1fr;
+    }
+
+    .partnership-cta {
+        padding: 70px 6%;
+    }
+}
+
+
+/* ========================================
+   PARTNERS PAGE — FINAL RESPONSIVENESS
+======================================== */
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    .partners-hero {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+    }
+
+    .partners-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+
+    .header-container {
+        width: 94%;
+    }
+
+    .main-nav {
+        gap: 12px 16px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .partners-hero {
+        grid-template-columns: 1fr;
+        padding: 55px 0;
+        gap: 35px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 11vw, 52px);
+    }
+
+    .founder-card {
+        width: 100%;
+        max-width: 390px;
+        margin: auto;
+    }
+
+.founder-card .partner-image {
+    width: 100%;
+    height: 300px;
+}
+
+    .partners-intro {
+        padding: 40px 22px 55px;
+    }
+
+    .partners-section {
+        padding: 55px 0;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .partners-grid {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+.partners-grid .partner-image {
+    width: 100%;
+    height: 320px;
+
+    }
+
+    .partnership-cta {
+        padding: 65px 22px;
+    }
+
+    .partnership-cta h2 {
+        font-size: 34px;
+    }
+
+    .partnership-opportunities {
+        gap: 15px;
+        margin: 32px 0;
+    }
+
+    .cta-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .partners-footer {
+        padding: 30px 15px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .partner-card,
+    .partner-image img,
+    .opportunity,
+    .hero-button,
+    .cta-button {
+        transition: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}

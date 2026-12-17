@@ -9738,14 +9738,14 @@ body:has(.learn-hero).modal-open {
     z-index: 5;
 }
 
-.ribbon-track {
+.awareness-ribbon-track {
     display: flex;
     align-items: center;
     width: max-content;
     animation: ribbon-scroll 35s linear infinite;
 }
 
-.ribbon-track span {
+.awareness-ribbon-track span {
     display: inline-block;
     padding: 0 25px;
     font-size: 13px;
@@ -9764,13 +9764,13 @@ body:has(.learn-hero).modal-open {
 }
 
 /* Pause when the visitor hovers over the ribbon */
-.awareness-ribbon:hover .ribbon-track {
+.awareness-ribbon:hover .awareness-ribbon-track {
     animation-play-state: paused;
 }
 
 /* Respect visitors who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
-    .ribbon-track {
+    .awareness-ribbon-track {
         animation: none;
     }
 }
@@ -9851,7 +9851,7 @@ body:has(.learn-hero).modal-open {
 }
 
 
-}
+
 
 /* Mobile layout */
 @media (max-width: 950px) {
